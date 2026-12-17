@@ -1,0 +1,6 @@
+Año: 2026 | Semana: 50
+Lunes: 04 06 24 26 27 43 | Comp: 39 | Reint: 04
+Jueves: 02 11 16 27 45 48 | Comp: 21 | Reint: 02
+Premios_Jueves:
+6+R = 0 | 3456
+Sábado: 06 32 36 37 42 45 | Comp: 40 | Reint: 02

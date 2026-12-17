@@ -1,0 +1,4 @@
+Año: 2026 | Semana: 40
+Lunes: 02 10 20 29 34 49 | Comp: 06 | Reint: 4
+Jueves: 04 14 16 22 33 45 | Comp: 46 | Reint: 7
+Sábado: 06 20 24 27 44 45 | Comp: 12 | Reint: 2

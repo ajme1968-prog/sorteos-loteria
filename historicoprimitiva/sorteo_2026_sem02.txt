@@ -1,0 +1,4 @@
+Año: 2026 | Semana: 02
+Lunes: 02 03 17 21 33 34 | Comp: 11 | Reint: 7
+Jueves: 04 09 14 25 27 34 | Comp: 45 | Reint: 0
+Sábado: 04 07 08 22 40 49 | Comp: 44 | Reint: 2
