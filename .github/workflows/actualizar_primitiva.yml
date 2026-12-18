@@ -1,0 +1,14 @@
+name: Actualizar Primitiva
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 22 * * 1,4,6'
+permissions:
+  contents: write
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Probar conexion
+        run: curl -s -o /dev/null -w "%{http_code}\n" "https://www.loteriasyapuestas.es/es/la-primitiva/resultados"
